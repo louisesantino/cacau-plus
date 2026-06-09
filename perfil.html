@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+    <nav class="app-nav"><a href="dashboard.html">← Dashboard</a><a href="perfil.html">Perfil</a><a
+            href="plantacoes.html">Plantações</a></nav>
+    <main class="profile-page">
+        <header class="profile-header hero-card">
+            <h1>Configurações do Perfil</h1>
+            <p>Gerencie suas informações pessoais, fazendas e plantas cadastradas</p>
+        </header>
+        <nav class="profile-tabs"><button class="active" data-tab="perfilSec">♙ Perfil</button><button
+                data-tab="fazendasSec">▦ Fazendas</button><button data-tab="plantasSec">🌱 Plantas</button></nav>
+        <section id="perfilSec" class="profile-section profile-card">
+            <h3>Informações Pessoais</h3>
+            <p class="small">Atualize seus dados pessoais e de contato</p>
+            <div class="avatar-big">♙</div>
+            <form id="profileForm">
+                <div class="grid-2">
+                    <div class="field"><label>Nome Completo *</label><input name="nome"></div>
+                    <div class="field"><label>CPF *</label><input name="cpf"></div>
+                    <div class="field"><label>Email *</label><input name="email"></div>
+                    <div class="field"><label>Telefone *</label><input name="telefone"></div>
+                    <div class="field"><label>Idade</label><input name="idade"></div>
+                </div>
+                <hr>
+                <h3>Endereço</h3>
+                <div class="grid-2">
+                    <div class="field"><label>CEP</label><input name="cep"></div>
+                    <div class="field"><label>Rua</label><input name="rua"></div>
+                    <div class="field"><label>Número</label><input name="numero"></div>
+                    <div class="field"><label>Bairro</label><input name="bairro"></div>
+                    <div class="field"><label>Cidade</label><input name="cidade"></div>
+                    <div class="field"><label>Estado</label><input name="estado"></div>
+                </div><button id="saveProfile" type="button" class="btn btn-black" style="float:right">💾 Salvar
+                    Alterações</button>
+                <div style="clear:both"></div>
+            </form>
+        </section>
+        <section id="fazendasSec" class="profile-section profile-card hidden">
+            <h3>Fazendas Cadastradas <a href="fazenda.html" class="btn btn-black"
+                    style="float:right;text-decoration:none">+ Nova Fazenda</a></h3>
+            <p class="small">Gerencie suas propriedades rurais</p>
+            <div id="farmList"></div>
+        </section>
+        <section id="plantasSec" class="profile-section profile-card hidden">
+            <h3>Plantas Cadastradas <a href="planta.html" class="btn btn-black"
+                    style="float:right;text-decoration:none">+ Nova Planta</a></h3>
+            <p class="small">Gerencie suas plantações e cultivos</p>
+            <div id="plantList"></div>
+        </section>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/perfil.js"></script>
+</body>
+
+</html>

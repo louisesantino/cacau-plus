@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Criar Conta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-brown">
+    <main class="center-page">
+        <form id="registerForm" class="auth-card tall" style="width:380px">
+            <div class="field"><label>CPF</label><input id="cpf" placeholder="***.***.***-**"></div>
+            <div class="field"><label>Email</label><input id="regEmail" placeholder="****@gmail.com"></div>
+            <div class="field"><label>Nome completo</label><input id="nome" placeholder="*****"></div>
+            <div class="field"><label>Senha</label><input id="regSenha" type="password" placeholder="*****"></div>
+            <div id="loader" class="loader hidden">Criando conta...</div><button class="btn btn-dark full">Create
+                Account</button>
+        </form>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

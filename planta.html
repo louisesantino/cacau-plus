@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cadastro de Planta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+    <nav class="app-nav"><a href="dashboard.html">← Dashboard</a><a href="perfil.html">Perfil</a><a
+            href="plantacoes.html">Plantações</a></nav>
+    <main class="center-page">
+        <form class="form-card wide" data-save="plantas">
+            <div class="form-title">
+                <h1>Sistema de Gestão da Fazenda</h1>
+                <p>Gerenciamento de fazenda e plantações</p>
+                <div class="ux-note">Depois de salvar, a planta aparecerá na tela de pesquisa e também no perfil.</div>
+            </div>
+            <div class="tabs"><a class="tab" href="fazenda.html">▦ Cadastro de Fazenda</a><button type="button"
+                    class="tab active">🌱 Cadastro de Planta/Safra</button></div>
+            <div class="field"><label>Nome da Planta/Cultura *</label><input name="planta"
+                    placeholder="Ex: Milho, Soja, Café"></div>
+            <div class="grid-2">
+                <div class="field"><label>Tipo de Cultura *</label><select name="tipo">
+                        <option value="">Selecione...</option>
+                        <option>Cacau</option>
+                        <option>Café</option>
+                        <option>Soja</option>
+                    </select></div>
+                <div class="field"><label>Variedade *</label><input name="variedade" placeholder="Digite a variedade">
+                </div>
+                <div class="field"><label>Data de Plantio *</label><input name="data" type="date"></div>
+                <div class="field"><label>Área Plantada *</label><input name="area" placeholder="0.00"></div>
+            </div>
+            <div class="grid-2">
+                <div class="field"><label>Quantidade de Sementes (kg) *</label><input name="quantidade"
+                        placeholder="0.00"></div>
+                <div class="field"><label>Status *</label><select name="status">
+                        <option>Em Crescimento</option>
+                        <option>Pronto para Colheita</option>
+                        <option>Colhido</option>
+                    </select></div>
+            </div>
+            <div class="grid-2">
+                <div class="field"><label>Localização/Lote *</label><input name="local" placeholder="Setor A - Lote 01">
+                </div>
+                <div class="field"><label>Tempo de Colheita (dias) *</label><input name="dias" type="number"
+                        placeholder="180"></div>
+            </div>
+            <div class="field"><label>Observações</label><textarea name="observacoes"
+                    placeholder="Informações adicionais sobre o plantio, tratamentos, etc."></textarea></div>
+            <div id="loader" class="loader hidden">Salvando...</div><button class="btn btn-green full">Cadastrar
+                Planta/Safra</button>
+            <p class="small" style="text-align:center">* Campos obrigatórios</p>
+        </form>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+    <script>requireLogin()</script>
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cadastro de Fazenda</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+    <nav class="app-nav"><a href="dashboard.html">← Dashboard</a><a href="perfil.html">Perfil</a><a
+            href="plantacoes.html">Plantações</a></nav>
+    <main class="center-page">
+        <form class="form-card wide" data-save="fazendas">
+            <div class="form-title">
+                <h1>Sistema de Gestão da Fazenda</h1>
+                <p>Gerenciamento de fazenda e plantações</p>
+                <div class="ux-note">Cadastre as fazendas antes de adicionar as plantações. Assim o dashboard fica mais
+                    claro para o usuário.</div>
+            </div>
+            <div class="tabs"><button type="button" class="tab active">▦ Cadastro de Fazenda</button><a class="tab"
+                    href="planta.html">🌱 Cadastro de Planta/Safra</a></div>
+            <div class="field"><label>Nome da Fazenda *</label><input name="fazenda"
+                    placeholder="Digite o nome da fazenda"></div>
+            <div class="grid-2">
+                <div class="field"><label>CNPJ *</label><input name="cnpj" placeholder="00.000.000/0000-00"></div>
+                <div class="field"><label>Área Total (hectares) *</label><input name="area" placeholder="0.00"></div>
+            </div>
+            <div class="field"><label>Nome do Responsável *</label><input name="responsavel"
+                    placeholder="Digite o nome do responsável"></div>
+            <div class="field"><label>Telefone *</label><input name="telefone" placeholder="(00) 00000-0000"></div>
+            <div class="field"><label>Endereço *</label><textarea name="endereco"
+                    placeholder="Rua, número, bairro, cidade, estado"></textarea></div>
+            <div id="loader" class="loader hidden">Salvando...</div><button class="btn btn-green full">Cadastrar
+                Fazenda</button>
+            <p class="small" style="text-align:center">* Campos obrigatórios</p>
+        </form>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+    <script>requireLogin()</script>
+</body>
+
+</html>

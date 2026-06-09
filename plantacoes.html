@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Fazenda de Cacau</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-brown">
+    <nav class="app-nav dark"><a href="dashboard.html">← Dashboard</a><a href="perfil.html">Perfil</a><a
+            href="plantacoes.html">Plantações</a></nav>
+    <main class="plants-page">
+        <h1>🌱 Fazenda de Cacau</h1>
+        <p>Sistema de Pesquisa e Gestão de Plantio</p>
+        <section class="filter-box"><input id="q"
+                placeholder="🔍 Pesquisar por nome, variedade ou localização..."><select id="status">
+                <option>Todos os Status</option>
+                <option>Em Crescimento</option>
+                <option>Pronto para Colheita</option>
+                <option>Colhido</option>
+            </select><button id="clearFilters" type="button" class="btn btn-dark">Limpar</button><a href="planta.html"
+                class="btn btn-green" style="text-decoration:none">+ Nova Planta</a></section>
+        <div id="loader" class="loader hidden">Carregando dados da API...</div>
+        <p id="count"></p>
+        <section id="cards" class="cards"></section>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/plantacoes.js"></script>
+</body>
+
+</html>

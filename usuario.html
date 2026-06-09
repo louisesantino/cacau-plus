@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cadastro de Usuário</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+    <nav class="app-nav"><a href="dashboard.html">← Dashboard</a><a href="perfil.html">Perfil</a><a
+            href="plantacoes.html">Plantações</a></nav>
+    <main class="center-page">
+        <form class="form-card" data-save="usuarios">
+            <div class="form-title">
+                <div class="avatar-big" style="width:58px;height:58px;font-size:30px">♙</div>
+                <h1>Cadastro de Usuário</h1>
+                <p>Sistema de Gestão da Fazenda</p>
+                <div class="ux-note">Cadastre usuários da equipe ou responsáveis que ajudam na gestão da fazenda.</div>
+            </div>
+            <div class="field"><label>Nome Completo *</label><input name="nome" placeholder="Digite o nome completo">
+            </div>
+            <div class="grid-2">
+                <div class="field"><label>CPF *</label><input name="cpf" placeholder="000.000.000-00"></div>
+                <div class="field"><label>Idade *</label><input name="idade" placeholder="Digite a idade"></div>
+                <div class="field"><label>E-mail *</label><input name="email" placeholder="seu@email.com"></div>
+                <div class="field"><label>Telefone *</label><input name="telefone" placeholder="(00) 00000-0000"></div>
+            </div>
+            <div class="field"><label>Endereço *</label><textarea name="endereco"
+                    placeholder="Rua, número, bairro, cidade, estado"></textarea></div>
+            <div id="loader" class="loader hidden">Salvando...</div><button class="btn btn-green full">Cadastrar
+                Usuário</button>
+            <p class="small" style="text-align:center">* Campos obrigatórios</p>
+        </form>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+    <script>requireLogin()</script>
+</body>
+
+</html>

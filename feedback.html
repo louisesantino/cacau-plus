@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-brown">
+    <nav class="app-nav dark"><a href="dashboard.html">← Dashboard</a><a href="perfil.html">Perfil</a><a
+            href="plantacoes.html">Plantações</a></nav>
+    <main class="feedback-page"><img src="assets/logo.png" style="width:70px;display:block;margin:0 auto 18px">
+        <section class="hero-card">
+            <div style="font-size:42px;color:var(--green)">▱</div>
+            <h1>Sua Opinião Importa!</h1>
+            <p>Ajude-nos a melhorar a experiência da Fazenda de Cacau. Conte-nos o que você achou!</p>
+        </section>
+        <form id="feedbackForm" class="feedback-card">
+            <h2>Deixe seu Feedback</h2>
+            <p class="small">Compartilhe sua experiência conosco. Todos os campos marcados com * são obrigatórios.</p>
+            <label><b>Como você avalia nosso site? *</b></label>
+            <div class="stars"><span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span></div>
+            <div class="grid-2">
+                <div class="field"><label>Nome Completo *</label><input name="nome" placeholder="Digite seu nome"></div>
+                <div class="field"><label>Email *</label><input name="email" placeholder="seu@email.com"></div>
+            </div>
+            <div class="field"><label>Categoria do Feedback</label><select name="categoria">
+                    <option value="">Selecione uma categoria</option>
+                    <option>Elogio</option>
+                    <option>Sugestão</option>
+                    <option>Crítica</option>
+                    <option>Problema técnico</option>
+                </select></div>
+            <div class="field"><label>Sua Mensagem *</label><textarea name="mensagem"
+                    placeholder="Conte-nos sobre sua experiência, sugestões ou críticas..."></textarea></div>
+            <div id="loader" class="loader hidden">Enviando feedback para a API...</div><button class="btn btn-black"
+                style="float:right">✈ Enviar Feedback</button>
+            <div style="clear:both"></div>
+        </form>
+        <section class="stats">
+            <div class="stat"><b style="color:var(--green)">1.247</b><span>Feedbacks Recebidos</span></div>
+            <div class="stat"><b style="color:#f6b700">4.8</b><span>Avaliação Média</span></div>
+            <div class="stat"><b style="color:#2563eb">94%</b><span>Clientes Satisfeitos</span></div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div style="text-align:center"><img src="assets/logo.png" style="width:70px"></div>
+        <div class="footer-grid">
+            <div>
+                <h3>Fazenda de Cacau</h3>
+                <p>Cultivando o melhor cacau orgânico do Brasil desde 1985.</p>
+            </div>
+            <div>
+                <h3>Links Rápidos</h3>
+                <p>Sobre Nós<br>Nossos Produtos<br>Sustentabilidade<br>Blog<br>Contato</p>
+            </div>
+            <div>
+                <h3>Contato</h3>
+                <p>Rua do Cacau, 123<br>(73) 3234-5678<br>contato@fazendacacau.com.br</p>
+            </div>
+            <div>
+                <h3>Siga-nos</h3>
+                <p>● ● ● ●</p><input placeholder="Seu email" style="padding:10px;border-radius:7px;border:0">
+            </div>
+        </div>
+    </footer>
+    <script src="js/api.js"></script>
+    <script src="js/feedback.js"></script>
+</body>
+
+</html>

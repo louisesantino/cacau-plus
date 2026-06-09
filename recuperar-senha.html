@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Recuperar Senha</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-brown">
+    <main class="center-page">
+        <div class="auth-wrap"><img class="logo" src="assets/logo.png">
+            <form id="recoverForm" class="auth-card" style="padding:80px 20px 50px;text-align:center">
+                <h3>Email Cadastrado</h3>
+                <div class="field"><input id="recoverEmail" placeholder="****@gmail.com"></div>
+                <div id="loader" class="loader hidden">Enviando código...</div><button class="btn btn-dark full">Send
+                    Code</button>
+                <div class="avatars" style="margin-top:42px">👩🏻‍🌾</div>
+            </form>
+        </div>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

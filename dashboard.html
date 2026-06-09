@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+  <a class="search-tab" href="plantacoes.html" title="Pesquisar plantações">⌕</a>
+
+  <main class="dashboard-shell dashboard-home">
+    <header class="dash-header">
+      <div>
+        <div class="dash-user-icon">☻</div>
+        <h1 id="dashboardTitle" class="dash-title">Cacau+</h1>
+        <p id="userNameLabel" class="small dash-user-label"></p>
+        <p id="dashboardHint" class="dash-hint"></p>
+      </div>
+
+      <div class="top-icons">
+        <button id="logoutBtn" class="btn btn-black" type="button">Sair</button>
+        <span title="Notificações">🔔</span>
+        <div class="settings">
+          <span class="gear" title="Configurações">⚙</span>
+          <nav id="configMenu" class="menu hidden">
+            <a href="fazenda.html">Cadastrar Fazenda</a>
+            <a href="usuario.html">Cadastrar Usuário</a>
+            <a href="perfil.html">Perfil / Configurações</a>
+            <a href="feedback.html">Feedback</a>
+          </nav>
+        </div>
+        <img class="dash-logo" src="assets/logo.png" alt="Cacau+">
+      </div>
+    </header>
+
+    <section class="dash-summary" aria-label="Resumo da fazenda">
+      <article class="summary-card">
+        <span>🏡</span>
+        <strong id="totalFazendas">0</strong>
+        <p>Fazendas cadastradas</p>
+      </article>
+      <article class="summary-card">
+        <span>🌱</span>
+        <strong id="totalPlantas">0</strong>
+        <p>Plantas/Safras</p>
+      </article>
+      <article class="summary-card">
+        <span>✅</span>
+        <strong id="totalColheita">0</strong>
+        <p>Prontas para colheita</p>
+      </article>
+      <article class="summary-card">
+        <span>💬</span>
+        <strong id="totalFeedbacks">0</strong>
+        <p>Feedbacks enviados</p>
+      </article>
+    </section>
+
+    <section class="dash-content-grid">
+      <article class="dash-panel dash-start-panel">
+        <div class="panel-head">
+          <div>
+            <h2>Próximas ações</h2>
+            <p>Comece pelos cadastros principais para liberar os dados do sistema.</p>
+          </div>
+        </div>
+        <div id="nextSteps" class="next-steps"></div>
+      </article>
+
+      <article class="dash-panel">
+        <div class="panel-head">
+          <div>
+            <h2>Acesso rápido</h2>
+            <p>Navegue pelas principais áreas do Cacau+.</p>
+          </div>
+        </div>
+        <div class="quick-grid">
+          <a href="fazenda.html" class="quick-card">🏡<span>Cadastrar Fazenda</span></a>
+          <a href="planta.html" class="quick-card">🌱<span>Cadastrar Planta</span></a>
+          <a href="plantacoes.html" class="quick-card">🔎<span>Pesquisar Plantio</span></a>
+          <a href="perfil.html" class="quick-card">⚙️<span>Perfil</span></a>
+        </div>
+      </article>
+
+      <article class="dash-panel dash-wide">
+        <div class="panel-head">
+          <div>
+            <h2>Plantações recentes</h2>
+            <p>As últimas plantas cadastradas aparecem aqui.</p>
+          </div>
+          <a href="plantacoes.html" class="panel-link">Ver todas</a>
+        </div>
+        <div id="recentPlants" class="recent-list"></div>
+      </article>
+
+      <article class="dash-panel">
+        <div class="panel-head">
+          <div>
+            <h2>Status do sistema</h2>
+            <p>Verificação da API obrigatória da atividade.</p>
+          </div>
+        </div>
+        <div id="apiStatus" class="api-status">
+          <div class="mini-loader"></div>
+          <span>Consultando API...</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script>requireLogin()</script>
+</body>
+</html>
